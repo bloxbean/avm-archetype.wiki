@@ -45,7 +45,7 @@ But if you are publishing it to Maven Central ([https://repo.maven.apache.org/ma
 5.  Update contract / template source java files
    *  The archetype's template source java files are kept under src/main/resources/archetype-resources/src/main/java
 
-   *  Update "__contractName__.java" file with your contract's content. You can use ${package} and ${contractName} variables to dynamically replace package and class name values during project generation.
+   *  Update `__contractName__.java` file with your contract's content. You can use ${package} and ${contractName} variables to dynamically replace package and class name values during project generation.
 
    *  If your project needs additional java files, you can create other java files in the same folder or sub-folders. You can use ${package} and ${contractName} variables wherever required. During project generation, appropriate folders will be created based on the package in the source template. 
 
