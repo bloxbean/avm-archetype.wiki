@@ -34,7 +34,7 @@ But if you are publishing it to Maven Central ([https://repo.maven.apache.org/ma
    *  If you are not planning to publish your archetype in maven central, you can comment or remove "profiles" section.
 
 4. Edit src/main/resources/META-INF/maven/archetype-metadata.xml
-   *  Change the defaultValue for "contractName" property to the contract name you want to use. This is the default file name for the generated contract project. Developers can pass their own value during project generation through -DcontractName=<name> parameter.
+   *  Change the defaultValue for "contractName" property to the contract name you want to use. This is the default file name for the generated contract project. Developers can pass their own value during project generation through `-DcontractName=<name>` parameter.
       
       Example:
       ```
@@ -43,21 +43,21 @@ But if you are publishing it to Maven Central ([https://repo.maven.apache.org/ma
         </requiredProperty>
       ```
 5.  Update contract / template source java files
-   *  The archetype's template source java files are kept under src/main/resources/archetype-resources/src/main/java
+   *  The archetype's template source java files are kept under `src/main/resources/archetype-resources/src/main/java`
 
-   *  Update `__contractName__.java` file with your contract's content. You can use ${package} and ${contractName} variables to dynamically replace package and class name values during project generation.
+   *  Update `__contractName__.java` file with your contract's content. You can use `${package}` and `${contractName}` variables to dynamically replace package and class name values during project generation.
 
-   *  If your project needs additional java files, you can create other java files in the same folder or sub-folders. You can use ${package} and ${contractName} variables wherever required. During project generation, appropriate folders will be created based on the package in the source template. 
+   *  If your project needs additional java files, you can create other java files in the same folder or sub-folders. You can use `${package}` and `${contractName}` variables wherever required. During project generation, appropriate folders will be created based on the package in the source template. 
 
 6.  Update contract's test source files
-   *  The archetype's test source java files are kept under src/main/resources/archetype-resources/src/test/java.
+   *  The archetype's test source java files are kept under `src/main/resources/archetype-resources/src/test/java`.
 
-   *  Similar to source template, you can use ${package} and ${contractName}  variables to dynamically replace package and contract name values during project generation.
+   *  Similar to source template, you can use `${package}` and `${contractName}`  variables to dynamically replace package and contract name values during project generation.
 
    *  You can also add additional test java files under this folder.
 
 7.  Build archetype project
-   * "mvn clean install" to build your archetype project. This will install the archetype binary in the local maven repository on your computer.
+   * `mvn clean install` to build your archetype project. This will install the archetype binary in the local maven repository on your computer.
 
 8.  Test your custom archetype
 
