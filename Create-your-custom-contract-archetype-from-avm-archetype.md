@@ -15,3 +15,15 @@ https://github.com/bloxbean/avm-archetype.git
    *  Change "developers" and "license" sections.
    *  Change "scm" section to point to your git repository.
    *  If you are not planning to publish your archetype in maven central, you can comment or remove "profiles" section.
+
+4. Edit src/main/resources/META-INF/maven/archetype-metadata.xml
+   *  Change the defaultValue for "contractName" property to the contract name you want to use.
+      
+      Example:
+      ```
+        <requiredProperty key="contractName">
+           <defaultValue>MyContract</defaultValue>
+        </requiredProperty>
+      ```
+
+
