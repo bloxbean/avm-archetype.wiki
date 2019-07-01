@@ -1,7 +1,13 @@
 # Overview
 The "avm-archetype" provides an template project to generate a Java Smart contract project through maven. By default, it generates a HelloAvm contract with corresponding test cases. This archetype is used from maven command line and IntelliJ IDEA to generate Java smart contract project.
 
-But, in case you want to create an archetype with your own smart contract template, you can easily do so with the following steps.
+But, in case you want to create your own avm archetype with your smart contract template, you can easily do so with the following steps.
+
+You also may want to publish your archetype to 
+      * Maven Central repository, so that other developers in Aion ecosystems can use it. 
+      * Alternatively, if you only want to publish it only inside your organization, you can publish it to your company's internal maven repository.
+
+But if you are publishing it to Maven Central, there is an option to make your archetype available in IntelliJ IDE. Please follow the simple process in #10 to register your archetype through Aion4j IDEA plugin.
  
 1. Fork and clone avm-archetype project.
 https://github.com/bloxbean/avm-archetype.git
