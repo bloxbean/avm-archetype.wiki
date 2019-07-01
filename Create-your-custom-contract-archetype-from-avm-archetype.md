@@ -28,5 +28,6 @@ https://github.com/bloxbean/avm-archetype.git
 5.  Update contract / template source java files
    *  The archetype's template source java files are kept under src/main/resources/archetype-resources/src/main/java
 
-   *  Update __contractName
+   *  Update __contractName__.java file with your content. You can use ${package} and ${contractName} placeholders whenever you need package and class name values respectively.
+   
 
