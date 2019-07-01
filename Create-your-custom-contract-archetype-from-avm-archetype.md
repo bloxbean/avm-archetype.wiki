@@ -4,7 +4,9 @@ The "avm-archetype" provides a template project to generate a Java Smart contrac
 But, in case you want to create your own avm archetype with your smart contract template, you can easily do so with the following steps.
 
 You may also want to publish your new archetype to 
+
       * Maven Central repository, so that it is publicly available to other developers. (The guidelines for publishing on Maven Central can be found here [https://central.sonatype.org/pages/ossrh-guide.html](https://central.sonatype.org/pages/ossrh-guide.html) )
+
       * Alternatively, if you want to publish it only inside your organization, you can publish it to your company's internal maven repository.
 
 But if you are publishing it to Maven Central ([https://repo.maven.apache.org/maven2/](https://repo.maven.apache.org/maven2/)), there is an option to make your archetype available in IntelliJ IDE. Please follow the simple process in #10 to register your archetype through Aion4j IDEA plugin.
