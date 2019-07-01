@@ -1,1 +1,1 @@
-Welcome to the avm-archetype wiki!
+1. [Create your custom archetype from Avm-archetype](https://github.com/bloxbean/avm-archetype/wiki/Create-your-custom-contract-archetype-from-avm-archetype)
