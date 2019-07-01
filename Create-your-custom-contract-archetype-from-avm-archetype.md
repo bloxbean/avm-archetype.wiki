@@ -1,5 +1,5 @@
 # Overview
-The "avm-archetype" provides an template project to generate a Java Smart contract project through maven. By default, it generates a HelloAvm contract with corresponding test cases. This archetype can be used from maven command line or IntelliJ IDEA to generate Java smart contract project.
+The "avm-archetype" provides a template project to generate a Java Smart contract project through maven. By default, it generates a HelloAvm contract with corresponding test cases. This archetype can be used from maven command line or IntelliJ IDEA to generate Java smart contract project.
 
 But, in case you want to create your own avm archetype with your smart contract template, you can easily do so with the following steps.
 
